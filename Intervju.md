@@ -14,3 +14,23 @@
 13. Sta se desava u slucaju da je radnik na bolovanju ili na godisnjem odmoru?
 14. Da li treba razlikovati radnike, to jeste da li se vrsi neka raspodjela po radnom mjestu i slicno?
 Nadam se da ce Vam ova pitanja pomoci da lakse izrazite Vase zelje i molim Vas da sve sto zelite a mi nismo spomenuli da nam detaljno opisete radi uspjesne saradnje.
+
+Odgovori na pitanja za intervju:
+1. Evidencija radnog vremena se vrši na način da se radnik loguje u sistem, nakon čega kreće odbrojavanje vremena i radnik ne smije izaći aplikacije. Nakon što radnik izađe iz iste, to se računa kao kraj njegovog radnog vremena.. Vrijeme zabilježeno nakon odbrojavanja je potrebno uporediti sa potrebnim brojem radnih sati u toku dana, te zabilježiti da li je radnik radio manje ili više od potrebnog.
+2. Da, jedna nadređena osoba će unijeti sve radnike u sistem.
+3. Podaci koju su neophodni za unos jednog radnika su:
+* Ime
+* Prezime
+* Datum zaposlenja
+* Pozicija
+4. Ne, odgovor na ovo pitanje možete pronaći u odgovoru na prvo pitanje.
+5. Nadređena osoba (administrator) ima mogunost raskidanja ugovora sa radnicima, nakon čega se taj radnik i njegov account brišu iz sistema.
+6. Različita prava pristupa imaju nadređena osoba/administrator i radnici.
+7. Sistem se kreira samo za jedno preduzeće.
+8. Sistem treba imati mogućnost kreiranja izvještaja. To mogu biti izvještaji o ukupnom broju sati za svakog radnika ili izvještaj koji nam daje spisak radnika koji su radili prekovremeno ili manje od potrebnog.
+9. Ovo ostavljam Vama na izbor.
+10. Izgled je također Vaš izbor.
+11. Ukoliko radnik ne dođe na posao, neće biti u mogućnosti pristupiti sistemu (sistemi su postavljeni isključivo na uređajima unutar poslovnica), te se neće moći logovati izabilježiti početak radnog vremena.
+12. Odgovor se nalazi u odgovoru na prvo pitanje.
+13. Dodajte neki poseban status za radnike koji su na bolovanju ili na godišnjem odmoru, gdje će se zabilježiti broj dana odsustva. U izvještajima o radnicima koji su radili manje sati od potrebnog se neće nalaziti radnici koji su bili na bolovanju ili godišnjem, jer su to opravdana i dogovorena odsustva.
+14. Radnici se razlikuju po svojim pozicijama.
